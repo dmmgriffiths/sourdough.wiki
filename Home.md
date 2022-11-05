@@ -9,7 +9,13 @@ Here is what I use to get the job done.
 - Tall glass jar: for storing and feeding your starter. Mine had peach halves in it!
 - Quarter cup: about the right size for feeding the starter 50g.
 - Dinner knife: for mixing the starter.
+- Elastic band: to mark the starter level before it rises.
 
 - Large glass bowl: for mixing the dough and letting it rise. The glass allows you to see the bubbles to judge rising progress.
 - Plastic wrap (cling film): for covering the bowl.
 - Parchment paper (baking paper): to go between dough and hot metal while baking. Stop the dough from sticking or scorching.
+
+## Specialists 
+
+- For focaccia:
+ - 
