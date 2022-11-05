@@ -17,5 +17,16 @@ Here is what I use to get the job done.
 
 ## Specialists 
 
-- For focaccia:
- - This [enameled roasting pan](https://crowcanyonhome.com/product/large-open-roaster/) makes a beautiful golden base, and releases the loaf easily.
+For focaccia:
+- This [enameled roasting pan](https://crowcanyonhome.com/product/large-open-roaster/) makes a beautiful golden base, and releases the loaf easily.
+
+For the boule:
+- Large Dutch oven, with a tight fitting lid. I use the Le Creuset enameled 5.5 quart with a metal handle. It’s one of my favorite things.
+- Round banneton.
+- Lame (sharp blade for scoring the dough).
+
+For the sandwich loaf:
+- 2 lb Pullman Pan with the lid off.
+
+# Ingredients 
+- White flour
