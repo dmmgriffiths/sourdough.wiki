@@ -35,4 +35,4 @@ For the sandwich loaf:
 - Rice flour. Used to flour the banneton. 
 - Cornmeal. Stops pizza from sticking to the pan.
 - Salt. Fine sea salt works well.
-- Olive oil. Always extra virgin, we use the Whole Foods 365 Italy.
+- Olive oil. Always extra virgin, we use the Whole Foods 365 Italian.
