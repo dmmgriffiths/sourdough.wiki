@@ -24,9 +24,15 @@ For the boule:
 - Large Dutch oven, with a tight fitting lid. I use the Le Creuset enameled 5.5 quart with a metal handle. It’s one of my favorite things.
 - Round banneton (proving basket). 
 - Lame (sharp blade for scoring the dough).
+- Large elastic band, keeps the plastic wrap on the banneton.
 
 For the sandwich loaf:
 - 2 lb Pullman Pan with the lid off.
 
 # Ingredients 
-- White flour. I use the best all purpose flour available, which is the Whole Foods organic all purpose. It has a little barley flour in the mix which works well. Bread flour gets a better oven spring, but I prefer the flavor of all purpose. 
+- White flour. I use the best all purpose flour available, which is the Whole Foods organic all purpose. It has a little barley flour in the mix which works well. Bread flour gets a better oven spring, but I prefer the flavor of all purpose.
+- Whole wheat flour. Again, get the good stuff!
+- Rice flour. Used to flour the banneton. 
+- Cornmeal. Stops pizza from sticking to the pan.
+- Salt. Fine sea salt works well.
+- Olive oil. Always extra virgin, we use the Whole Foods 365 Italy.
