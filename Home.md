@@ -10,7 +10,8 @@ Here is what I use to get the job done.
 - Quarter cup: about the right size for feeding the starter 50g.
 - Dinner knife: for mixing the starter.
 - Elastic band: to mark the starter level before it rises.
-
+- Dough scraper: for dividing dough and shaping.
+- Digital scale: you need the accuracy of a digital scale rather than using cup measurements. I recommend getting a scale which uses normal batteries (rather than those small round ones which you don’t already have in the drawer).
 - Large glass bowl: for mixing the dough and letting it rise. The glass allows you to see the bubbles to judge rising progress.
 - Plastic wrap (cling film): for covering the bowl.
 - Parchment paper (baking paper): to go between dough and hot metal while baking. Stop the dough from sticking or scorching.
